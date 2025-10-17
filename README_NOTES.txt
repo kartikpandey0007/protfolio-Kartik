@@ -1,0 +1,1 @@
+Next steps: run `npm install` in the project root to install dependencies. Update project and social links in the components to real URLs.
