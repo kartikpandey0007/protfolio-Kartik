@@ -12,13 +12,16 @@ const Achievements = () => {
 
   return (
     <section id="achievements" className="py-10">
-      <h2 className="text-2xl font-semibold mb-4">Achievements</h2>
-      <div className="bg-white p-6 rounded-lg shadow">
-        <ul className="list-disc list-inside space-y-2 text-gray-700">
+      <h2 className="text-2xl font-semibold mb-6">Achievements</h2>
+      <div className="bg-white p-6 rounded-xl">
+        <div className="grid md:grid-cols-2 gap-4 text-gray-700">
           {items.map((it) => (
-            <li key={it}>{it}</li>
+            <div key={it} className="flex items-start gap-3">
+              <div className="mt-1 text-indigo-600">•</div>
+              <div>{it}</div>
+            </div>
           ))}
-        </ul>
+        </div>
       </div>
     </section>
   )

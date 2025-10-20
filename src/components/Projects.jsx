@@ -26,17 +26,19 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section id="projects" className="py-10">
-      <h2 className="text-2xl font-semibold mb-4">Projects</h2>
+    <section id="projects" className="py-12">
+      <h2 className="text-2xl font-semibold mb-6">Projects</h2>
       <div className="grid md:grid-cols-3 gap-6">
         {projects.map((p) => (
-          <article key={p.title} className="bg-white p-4 rounded-lg shadow">
-            <h3 className="font-medium">{p.title}</h3>
-            <p className="text-sm text-gray-600 mt-1">{p.tech}</p>
+          <article key={p.title} className="bg-white p-6 rounded-xl card-hover">
+            <div className="flex items-start justify-between">
+              <h3 className="font-medium text-lg">{p.title}</h3>
+              <span className="text-xs text-gray-500">{p.tech.split(',').slice(0,2).join(', ')}...</span>
+            </div>
             <p className="text-gray-700 mt-3 text-sm">{p.description}</p>
             <div className="mt-4 flex gap-3">
-              <a href={p.live} className="text-blue-600 text-sm">Live Site</a>
-              <a href={p.repo} className="text-blue-600 text-sm">GitHub Repo</a>
+              <a href={p.live} className="text-indigo-600 text-sm font-medium">Live Site</a>
+              <a href={p.repo} className="text-indigo-600 text-sm font-medium">GitHub Repo</a>
             </div>
           </article>
         ))}

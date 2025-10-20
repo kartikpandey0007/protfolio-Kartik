@@ -5,3 +5,10 @@
 html, body, #root {
   height: 100%;
 }
+
+/* Custom utilities */
+html { scroll-behavior: smooth; }
+.fade-up { transform: translateY(6px); opacity: 0; transition: all 360ms ease; }
+.fade-up.in-view { transform: translateY(0); opacity: 1; }
+.card-hover { transition: transform 200ms ease, box-shadow 200ms ease; }
+.card-hover:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(2,6,23,0.12); }

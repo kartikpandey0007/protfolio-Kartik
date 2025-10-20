@@ -26,14 +26,14 @@ const Skills = () => {
 
   return (
     <section id="skills" className="py-10">
-      <h2 className="text-2xl font-semibold mb-4">Skills</h2>
+      <h2 className="text-2xl font-semibold mb-6">Skills</h2>
       <div className="grid md:grid-cols-3 gap-4">
         {categories.map((c) => (
-          <div key={c.title} className="bg-white p-4 rounded-lg shadow">
-            <h4 className="font-medium mb-2">{c.title}</h4>
+          <div key={c.title} className="bg-white p-5 rounded-xl">
+            <h4 className="font-medium mb-3">{c.title}</h4>
             <ul className="flex flex-wrap gap-2">
               {c.items.map((s) => (
-                <li key={s} className="text-sm bg-gray-100 px-2 py-1 rounded">{s}</li>
+                <li key={s} className="text-sm bg-gray-50 border border-gray-100 px-3 py-1 rounded-full">{s}</li>
               ))}
             </ul>
           </div>
